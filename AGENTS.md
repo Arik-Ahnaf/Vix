@@ -105,9 +105,9 @@ Planned for later, **do not build now**: project save/load, and several videos o
 In the design file:
 
 - Page "00 · Design System" has the guidelines, icons and components. Page "Editor" has the screens.
-- Use the frame "Video Editor 1 · Razor only" (assumed current). The other two editor frames show Text, Adjust and Speed tools, which are out of scope.
-- The Compressor and Audio Extractor have tabs in the top bar, but no screens yet. Ask the user before designing them.
-- Where the design and this file disagree on scope or behavior, this file wins. For example, the guidelines say "Platform: web", but Vix is a native desktop app.
+- Build the GUI from the frame "Video Editor 1 · Razor only" for now. Ignore the other two editor frames; they show Text, Adjust and Speed tools, which are out of scope.
+- The Compressor and Audio Extractor have tabs in the top bar, but no screens yet. The user will design them later; do not invent layouts for them.
+- Where the design and this file disagree on scope or behavior, this file wins. The guidelines' "Platform: web" line is a mistake: Vix is a native desktop app.
 
 ## Rules for These Documents
 

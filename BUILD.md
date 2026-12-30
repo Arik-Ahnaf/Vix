@@ -1,6 +1,6 @@
 # Build
 
-> **Planned:** there is no `Cargo.toml` yet. No command here has been run for this project. Remove this note once the Linux build works.
+> The app is UI only so far and does not use libmpv or ffmpeg yet. The release build and everything on Windows except the type-check are untested.
 
 ## Prerequisites
 
@@ -31,8 +31,6 @@ Do not commit these binaries.
 
 ## Setup
 
-Planned, from the project root:
-
 ```bash
 git clone https://github.com/Arik-Ahnaf/Vix.git && cd Vix
 cargo fetch
@@ -41,8 +39,6 @@ cargo fetch
 Local secrets go in `.env`, which git ignores. Never commit it.
 
 ## Run in Development
-
-Planned:
 
 ```bash
 cargo run
@@ -55,8 +51,6 @@ env -u WAYLAND_DISPLAY cargo run
 ```
 
 ## Checks
-
-Planned:
 
 | Check | Command |
 |---|---|
@@ -100,7 +94,7 @@ rustup target add x86_64-pc-windows-msvc
 cargo check --target x86_64-pc-windows-msvc
 ```
 
-The command was tried on Linux with an empty app using eframe 0.38.1 (`glow`) and `libmpv2` 7, and passed. A dependency that compiles C code may break it.
+The command passes for the current app. It also passed for an empty app that used `libmpv2` 7. A dependency that compiles C code may break it.
 
 **Before release (Windows):** the user boots the Windows partition for the full check: build, run the tests, then test playback, export from each tool, and GPU encoding.
 

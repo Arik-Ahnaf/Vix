@@ -18,3 +18,9 @@
 - **Files:** AGENTS.md, BUILD.md, PACKAGING.md, TRACKER.md
 - **Verified:** Documentation only; build and packaging commands not run.
 - **Limitations:** Open decisions: Windows build machine, minimum Windows and ffmpeg versions, AppImage and installer tools, signing, distribution channel.
+
+## 2026-12-30 22:20 +06 — Editor page UI
+- **What:** Added the first code: an egui/eframe (glow) app that shows the editor page from the design frame "Video Editor 1 · Razor only", with sample data. Icons and the wordmark were exported from the design; Inter is bundled. Playing, scrubbing, zoom, mute and the go-to field work as UI only.
+- **Files:** Cargo.toml, src/main.rs, src/editor/, src/widgets.rs, src/theme.rs, src/timecode.rs, assets/
+- **Verified:** fmt, clippy and 6 unit tests pass; opened on Wayland and X11 (Arch, KDE); page driven headlessly at 960x640 and 1440x900; Windows type-check passes.
+- **Limitations:** Import, Export, Undo, Redo, Full screen, the Razor cut and the clip handles do nothing yet. The sample video leaves out the design's caption, since titles are out of scope. Not run on Windows.

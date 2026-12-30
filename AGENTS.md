@@ -4,7 +4,7 @@
 
 Vix is a light, fast desktop video tool written in Rust for Windows and Arch Linux. It has three tools: Cutter, Compressor and Audio Extractor. It is deliberately not a full editor: no effects, titles or multi-track. License: GPL-3.0-or-later.
 
-**Status:** new project, no code yet. Items marked "(planned)" are not set up.
+**Status:** the editor page exists as UI only, with sample data and no video backend. Items marked "(planned)" are not set up.
 
 ## Target OS / Browser
 
@@ -17,12 +17,12 @@ The AppImage may run on other distributions, but only Arch is a supported target
 
 ## Tech Stack
 
-Versions are the current releases on crates.io as of 2026-12-30. Once `Cargo.toml` exists, it is the source of truth.
+Versions are the current releases on crates.io as of 2026-12-30. `Cargo.toml` is the source of truth.
 
 | Area | Choice | Version |
 |---|---|---|
-| Language | Rust | stable, 1.95+ (planned; required by eframe 0.38.1) |
-| UI | egui / eframe with the `glow` (OpenGL) renderer, not wgpu | 0.38 (planned) |
+| Language | Rust | stable, 1.95+ (required by eframe 0.38.1) |
+| UI | egui / eframe with the `glow` (OpenGL) renderer, not wgpu | 0.38 |
 | Preview | libmpv through the `libmpv2` crate, drawn with mpv's OpenGL render API | crate 7.0 (planned); mpv 0.35+ |
 | Cut preview | mpv EDL (`edl://`), with no preview rendering | |
 | Export and probing | `ffmpeg` / `ffprobe` as child processes | minimum version TBD |
